@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, rgb(34 197 94 / 0.10), transparent 28rem),
+    linear-gradient(180deg, #fffaf0 0%, #f8fafc 44%, #ffffff 100%);
+  color: #111827;
+}
+
+::selection {
+  background: #276749;
+  color: white;
+}
